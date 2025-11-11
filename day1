@@ -1,0 +1,216 @@
+// Online Javascript Editor for free
+// Write, Edit and Run your Javascript code using JS Online Compiler
+
+// console.log("Try programiz.pro");
+// let num = 3
+// i = 1
+// while(i<=10){
+// console.log(`3 * ${i} = ${i*num}`)
+// i++
+// }
+// let num = 551
+
+// // parseInt(prompt("Enter a number: "))
+// evenNum = ""
+// for(let i=1; i<=num; i++) {
+//     if (i%2==0) {
+//         evenNum += " " + i 
+//     }
+// }
+// console.log(evenNum)
+// let person = {
+//     name: "sai kiran",
+//     age: 22,
+//     city: " hyderabad"
+// }
+// // console.log(person)
+// // // console.log(`${person.name} ${person.age} ${person.city}`)
+// console.log(Object.keys(person))
+// console.log(Object.values(person))
+// console.log(Object.entries(person))
+// let name = "naresh"
+// let age =  24
+// let isstudent = true
+// let given;
+// let empty = null
+// console.log(typeof name, name)
+// console.log(typeof age , age)
+// console.log(typeof isstudent, isstudent)
+// console.log(typeof given, given)
+// console.log (typeof empty;  empty)
+// let name = "sai"
+// let age = 24
+// let city = "hydrabad"
+// console.log(`im ${name} ${age} years old, from ${city}`)
+
+// swap two numbers without using a third variable
+// let a = 10
+// let b = 20
+// a = a+b
+// b = a-b
+// a = a-b
+// console.log(a)
+// console.log(b)
+
+// check a constant pi = 3.14 calculate area of a circle with radius s
+// let pi =3.14
+// let radius = 5
+// console.log(pi*radius)
+
+
+// var a;
+// a = 10;
+// var a = 20;
+// let b;
+// b = 10;
+// const c = 20;
+// console.log(a)
+// console.log(b)
+// console.log(c)
+// console.log(b)
+
+// let num1 = 2
+// let num2 = 3
+// let sum = num1 + num2
+// console.log(sum)
+
+// rev num
+// let name = "naresh";
+// let rev = ""
+// for(i = name.length -1; i>=0; i--){
+// rev +=  name[i]
+// }
+// console.log(rev)
+// let name = "naresh";
+// let rev = "";
+// let i = 0;
+// // Step 1: find length manually
+// while (name[i] !== undefined) {
+//   i++;
+// }
+// // Step 2: now i is total length, so last index = i - 1
+// i = i - 1;
+// // Step 3: reverse loop
+// while (i >= 0) {
+//   rev += name[i];
+//   i--;
+// }
+// console.log(rev); // "hseran"
+//  Find the largest of three numbers.
+// let a = 2
+// let b = 1
+// let c = 3
+// if(a>b && b>c){
+//     console.log("a is grate")
+// }else if(b>a && b>c){
+//     console.log("b is grate")
+// }else{
+//     console.log("c is grater")
+// }
+// let num = 22
+// if(num%2 == 0){
+//     console.log("even")
+// }else{
+//     console.log("odd")
+// }
+//  let marks = parseInt(prompt("Enter your marks: "))
+// if (marks >= 90) {
+//     console.log("A grade")
+// }
+// else if (marks >= 80) {
+//     console.log("B grade")
+// }
+// else if (marks >= 70){
+//     console.log("C grade")
+// }
+// else{
+//     console.log("Fail")
+// }
+
+// switch
+// let num = parseInt(prompt("Enter a day number: "))
+// switch(num){
+//     case 1:
+//         console.log("Monday")
+//         break;
+//     case 2:
+//         console.log("Tuesday")
+//         break;
+//     case 3:
+//         console.log("Wednesday")
+//         break;
+//     case 4:
+//         console.log("Thursday")
+//         break;
+//     case 5:
+//         console.log("Friday")
+//         break;
+//     case 6:
+//         console.log("Saturday")
+//         break;
+//     case 7:
+//         console.log("Sunday")
+//         break;
+//     default:
+//         console.log("Enter less than 7")
+// }
+
+
+// print numbbers form  1to n 
+// let num = 20
+// let numbers = " "
+// for(let i =1; i<=num; i++){
+//     numbers +=" "+ i
+// }
+// console.log(numbers)
+
+// odd number
+// let i = 1;
+// while (i <= 50) {
+//   console.log(i);
+//   i += 2; // move to next odd number
+// }
+
+// let i = 1;
+// while (i <= 50) {
+//   console.log(i);
+//   i += 2; // move to next odd number
+// }
+// for(let i=5; i>=1; i--) {
+//     stars = " "
+//     for(let j=1; j<=i; j++) {
+//         stars += "*"
+//     }
+//     console.log(stars)
+// }
+
+
+// UPPER HALF
+for (let i = 1; i <= 5; i++) {
+  let pattern = "";
+  // print spaces
+  for (let s = 1; s <= 5 - i; s++) {
+    pattern += " ";
+  }
+  // print stars
+  for (let j = 1; j <= i; j++) {
+    pattern += "*";
+  }
+  console.log(pattern);
+}
+// LOWER HALF
+for (let i = 4; i >= 1; i--) { // start from 4 to avoid double middle row
+  let pattern = "";
+  // print spaces
+  for (let s = 1; s <= 5 - i; s++) {
+    pattern += " ";
+  }
+  // print stars
+  for (let j = 1; j <= i; j++) {
+    pattern += "*";
+  }
+  console.log(pattern);
+}
+
+
+
